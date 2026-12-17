@@ -8,7 +8,7 @@ Nutrition facts for recipe entries. Authors fill in a ready-made fieldset, and o
 - A switch for recipe totals: the addon divides them by the number of servings
 - Semantic table markup with a caption and row headers, no JavaScript
 - A `NutritionInformation` object for your Recipe JSON-LD
-- A Blade view you can publish and change
+- A Blade view you can override
 
 ## Installation
 
@@ -63,11 +63,7 @@ Keys: `serving`, `servings`, `total`, `calories`, `fat`, `saturatedfat`, `transf
 
 ## Styling
 
-No CSS is loaded. `resources/css/example.css` is a small starting point. To change the markup, copy the view:
-
-```
-php artisan vendor:publish --tag=nutrition-panel-views
-```
+No CSS is loaded. `resources/css/example.css` is a small starting point. To change the markup, copy `resources/views/panel.blade.php` from this package to `resources/views/vendor/nutrition-panel/panel.blade.php` in your site.
 
 ## What it is not
 
