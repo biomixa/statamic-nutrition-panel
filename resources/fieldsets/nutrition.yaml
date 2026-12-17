@@ -1,0 +1,118 @@
+title: 'Nutrition'
+fields:
+  -
+    handle: nutrition
+    field:
+      type: group
+      display: 'Nutrition'
+      instructions: 'Leave a field empty to keep it out of the table.'
+      fields:
+        -
+          handle: serving
+          field:
+            display: 'Serving size'
+            type: text
+            placeholder: '1 bowl (250 g)'
+            width: 50
+        -
+          handle: servings
+          field:
+            display: 'Servings in the recipe'
+            type: float
+            width: 25
+        -
+          handle: total
+          field:
+            display: 'Numbers are for the whole recipe'
+            type: toggle
+            width: 25
+        -
+          handle: calories
+          field:
+            display: 'Calories'
+            type: float
+            width: 25
+        -
+          handle: fat
+          field:
+            display: 'Total fat (g)'
+            type: float
+            width: 25
+        -
+          handle: saturatedfat
+          field:
+            display: 'Saturated fat (g)'
+            type: float
+            width: 25
+        -
+          handle: transfat
+          field:
+            display: 'Trans fat (g)'
+            type: float
+            width: 25
+        -
+          handle: cholesterol
+          field:
+            display: 'Cholesterol (mg)'
+            type: float
+            width: 25
+        -
+          handle: sodium
+          field:
+            display: 'Sodium (mg)'
+            type: float
+            width: 25
+        -
+          handle: carbohydrate
+          field:
+            display: 'Total carbohydrate (g)'
+            type: float
+            width: 25
+        -
+          handle: fiber
+          field:
+            display: 'Dietary fiber (g)'
+            type: float
+            width: 25
+        -
+          handle: sugars
+          field:
+            display: 'Total sugars (g)'
+            type: float
+            width: 25
+        -
+          handle: addedsugars
+          field:
+            display: 'Added sugars (g)'
+            type: float
+            width: 25
+        -
+          handle: protein
+          field:
+            display: 'Protein (g)'
+            type: float
+            width: 25
+        -
+          handle: vitamind
+          field:
+            display: 'Vitamin D (mcg)'
+            type: float
+            width: 25
+        -
+          handle: calcium
+          field:
+            display: 'Calcium (mg)'
+            type: float
+            width: 25
+        -
+          handle: iron
+          field:
+            display: 'Iron (mg)'
+            type: float
+            width: 25
+        -
+          handle: potassium
+          field:
+            display: 'Potassium (mg)'
+            type: float
+            width: 25

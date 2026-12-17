@@ -1,0 +1,21 @@
+{
+    "name": "biomixa/nutrition-panel",
+    "description": "Nutrition facts for recipe entries in Statamic: a fieldset, a table with percent Daily Values and schema.org data.",
+    "keywords": ["statamic", "addon", "recipe", "nutrition", "food", "schema.org"],
+    "homepage": "https://biomixa.com/",
+    "license": "MIT",
+    "authors": [{"name": "BIOMIXA", "homepage": "https://biomixa.com/"}],
+    "support": {"issues": "https://github.com/biomixa/statamic-nutrition-panel/issues"},
+    "require": {
+        "php": "^8.2",
+        "statamic/cms": "^5.0 || ^6.0"
+    },
+    "autoload": {"psr-4": {"Biomixa\\NutritionPanel\\": "src"}},
+    "extra": {
+        "statamic": {
+            "name": "Nutrition Panel",
+            "description": "Nutrition facts for recipe entries, with percent Daily Values and schema.org data."
+        },
+        "laravel": {"providers": ["Biomixa\\NutritionPanel\\ServiceProvider"]}
+    }
+}
